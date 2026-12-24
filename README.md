@@ -95,3 +95,13 @@ Interfaz (UI/UX): Alternancia dinámica entre cuadrícula y lista, insignias por
 Filtrado y Spinner: Llenado dinámico de tipos a partir de los datos cargados, búsqueda por nombre o #ID (incluyendo 094), filtro por región y botón de limpiar filtros.
 
 Caché y Actualización: Lectura Cache-First con respaldo local que prioriza a #094 Gengar, registro de última sincronización y recarga manual con manejo de errores.
+
+
+📸 6. Capturas de Implementación
+
+<img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/cf1cb1d6-88f3-4986-97a0-0c5e2078a0e9" />
+<img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/dc8d8e08-cca3-4636-a2f8-8e38173488a9" />
+<img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/c24b4807-b6c1-4afc-8c6f-e38b272b0fef" />
+
+
+
