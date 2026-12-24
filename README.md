@@ -32,3 +32,66 @@ Este repositorio contiene la práctica individual de **Interfaces Móviles** des
 [PokeAPI REST] ──(Retrofit/OkHttp)──┐
                                     ├──> [PokemonRepository] ──(StateFlow)──> [PokemonViewModel] <──(Eventos)── [PokedexHomeScreen]
 [PokemonCacheManager] ──(JSON/Prefs)┘
+
+
++-------------------------------------------------------+
+| [O] PokéDex M3                     [Grid/List] [<3]   |
++-------------------------------------------------------+
+| [Cloud] Servidor en Vivo / Caché Local       [Sync]   |
++-------------------------------------------------------+
+| [Q] Buscar por nombre o #ID...                 [X]    |
++-------------------------------------------------------+
+| [v] Filtrar Tipo (Spinner M3: Todos/Ghost/Poison/...) |
++-------------------------------------------------------+
+| (X) Todas  ( ) Kanto  ( ) Johto  ( ) Hoenn            |
++-------------------------------------------------------+
+| #094 Gengar [<3]  |  #001 Bulbasaur [<3]              |
+| [Ghost] [Poison]  |  [Grass] [Poison]                 |
++-------------------------------------------------------+
+
++-----------------------------------+
+| #094                 [<3]  [ X ]  |
+|        ( GENGAR ARTWORK )         |
+|              Gengar               |
+|         [Ghost] [Poison]          |
+| Peso: 40.5 kg | Altura: 1.5 m     |
+| Región: Kanto                     |
+| HP 60 | Atk 65 | Def 60 | SpA 130 |
++-----------------------------------+
+
+
+
+📐 3. Esquemas Estructurales (Wireframes)
+TopAppBar: Título centrado, botón para alternar entre LazyVerticalGrid (2 columnas) y LazyColumn, y filtro de favoritos.
+
+Header de Caché: Tarjeta tonal con estado de conexión, timestamp de última sincronización y botón de recarga.
+
+Controles de Filtro: OutlinedTextField reactivo, ExposedDropdownMenuBox (Spinner M3) y LazyRow con FilterChip.
+
+Detalle: ModalBottomSheet con PokemonTypeBadge y barras de estadísticas animadas.
+
+🎨 4. Maquetado Visual (Mockups)
+Material 3 / Material You: Soporte para colores dinámicos en Android 12+ con respaldo Material 3, bordes redondeados de 16.dp a 24.dp y elevación tonal de 2.dp a 6.dp.
+
+Paleta por tipo:
+
+Fuego: #FFFF5722
+
+Agua: #FF2196F3
+
+Planta: #FF4CAF50
+
+Eléctrico: #FFFFEB3B
+
+Psíquico: #FFE91E63
+
+Veneno: #FF9C27B0
+
+Fantasma (Ghost): #FF7B1FA2
+
+🚀 5. Propuestas de Mejora Implementadas
+Interfaz (UI/UX): Alternancia dinámica entre cuadrícula y lista, insignias por tipo (PokemonTypeBadge) y ficha de detalle con barras animadas.
+
+Filtrado y Spinner: Llenado dinámico de tipos a partir de los datos cargados, búsqueda por nombre o #ID (incluyendo 094), filtro por región y botón de limpiar filtros.
+
+Caché y Actualización: Lectura Cache-First con respaldo local que prioriza a #094 Gengar, registro de última sincronización y recarga manual con manejo de errores.
