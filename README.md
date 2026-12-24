@@ -97,9 +97,3 @@ Filtrado y Spinner: Llenado dinámico de tipos a partir de los datos cargados, b
 Caché y Actualización: Lectura Cache-First con respaldo local que prioriza a #094 Gengar, registro de última sincronización y recarga manual con manejo de errores.
 
 
-📸 6. Capturas de Implementación
-
-<img width="864" height="1152" alt="6d5c60df-cc41-4d39-b7b4-738735245c44" src="https://github.com/user-attachments/assets/bda3b6ce-155d-4931-a545-e97804da0904" />
-<img width="864" height="1152" alt="c72131b8-0e05-4b2e-99f7-c7d4c9996514" src="https://github.com/user-attachments/assets/36f6d603-d6f1-48c6-b6aa-043e9602f9cf" />
-<img width="864" height="1152" alt="7173dc85-c8c1-4a92-b37f-00090b212120" src="https://github.com/user-attachments/assets/5504ac09-97c8-41fe-9e09-64c01c2dd266" />
-<img width="864" height="1152" alt="659bc813-16a1-4f10-aea5-06f2f2c557ae" src="https://github.com/user-attachments/assets/322443be-2b6c-4908-b7b3-e6f3315f9c3f" />
